@@ -7,7 +7,5 @@
 **How To Uninstall Dependencies (If you don't need them)**<br>
 **Uninstall imagemagick**<br>
 `sudo apt-get remove imagemagick* -y`<br><br>
-**Uninstall potrace**<br>
-`sudo apt-get remove potrace* -y`<br><br>
 **Uninstall pngquant**<br>
 `sudo apt-get remove pngquant* -y`
